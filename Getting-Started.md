@@ -1,6 +1,15 @@
 # Cloning the template
-To clone the template, make sure you're logged in with the GitHub account you want to host Feeling-o-meter on. Alternatively, if you want to host it somewhere else, like on a server or VPS, go to your server/VPS's terminal, and type `git clone https://github.com/JoshAtticus/Feeling-o-meter`
+To clone the template, make sure you're logged in with the GitHub account you want to host Feeling-o-meter on. 
+
+> **Cloning on a server or VPS**
+>
+> Go to your server/VPS's terminal, and type `git clone https://github.com/JoshAtticus/Feeling-o-meter`.
+
+
+Once you're on the right GitHub account, click the "Use this Template" button on the Code section of this repo.
+
+![The "Use this Template" button on the GitHub website](https://user-images.githubusercontent.com/72828296/189575068-6b955a13-9f5d-4ff8-b5c8-190ab2a6f7c8.png)
 
 
 # Finalising
-On
+Once you've clicked the "Use this Template" button, you can create a new repo containing the Feeling-o-meter code. We recommend setting the repo as private while you are still setting it up.
