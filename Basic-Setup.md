@@ -1,3 +1,5 @@
+**If you haven't already completed the Getting Started guide, go complete it [here](https://github.com/JoshAtticus/Feeling-o-meter/wiki/Getting-Started) first**
+
 # Changing the page titles
 The page title is made unique, especially with that (name) part begging you to change it.
 ## index.html
