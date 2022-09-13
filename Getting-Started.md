@@ -14,4 +14,6 @@ Once you're on the right GitHub account, click the "Use this Template" button on
 # Finalising
 Once you've clicked the "Use this Template" button, you can create a new repo containing the Feeling-o-meter code. We recommend setting the repo as private while you are still setting it up.
 
-![Creating the new repo](https://user-images.githubusercontent.com/72828296/189575614-196a941c-7fe6-460b-a8ea-656c6ecd35a1.png)
+> **Note**
+>
+> For simplicity in the future, we recommend calling your repo (or folder on your server) "feeling-o-meter", as this will eliminate the need for further favicon setup.
