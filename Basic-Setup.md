@@ -55,3 +55,18 @@ Open up `index.html`, and go to the top of the page. Inside the <head> tags, cha
 Open up `about.html`, and go to the top of the page. Inside the <head> tags, change every instance of "feeling-o-meter" to the name of your repo.
 ### contact.html
 Open up `contact.html`, and go to the top of the page. Inside the <head> tags, change every instance of "feeling-o-meter" to the name of your repo.
+
+# Deploying Feeling-o-meter
+You need to deploy feeling-o-meter before you can access it. **This is only needed if you are using GitHub Pages.**
+## Enabling GitHub Pages
+GitHub Pages is a free website deployment service by GitHub. We need to enable it to access Feeling-o-meter.
+### Step 1 - Open Pages Settings
+Start by clicking on the "Settings" button near the top of your repo's website. Once in the Settings, select "Pages" from the sidebar.
+
+![Settings Button](https://user-images.githubusercontent.com/72828296/189809471-a45150d0-034d-4e5a-8d89-1514a02797a0.png)
+
+![Pages Button](https://user-images.githubusercontent.com/72828296/189809549-3631b3d9-695e-4764-81cb-89b000f1f134.png)
+### Step 2 - Enabling GitHub Pages from branch
+Once in the Pages section of the Settings menu, look for the "Branch" section. Once you've found it, open the "None ⏷" dropdown menu, and select the "main" branch. Once selected, press the "Save" button to enable GitHub pages.
+
+![Branch Section](https://user-images.githubusercontent.com/72828296/189810056-73dc3a46-5a6f-431e-8a45-11b37e6815f6.png)
