@@ -32,3 +32,9 @@ Open up `contact.html` and locate the comment `<!--Use h3 to put some social lin
 
 ![Code block](https://user-images.githubusercontent.com/72828296/189793872-d7dc80a5-29ff-4f42-8faa-78ea13db87f3.png)
 
+# Setting up favicons
+Favicons are the icons you see next to the title, and setting them up will depend on where you are hosting Feeling-o-meter.
+## Finding your website address
+By default when you are using GitHub Pages, your website will be hosted on *yourgithubusername*.github.io/repo-name. In this tutorial, our repo name is going to be `Feeling-o-meter` and our GitHub username is `JoshAtticus`.
+## Setting up
+If your website is `yourgithubusername.github.io/feeling-o-meter`, **congratulations, you do not need to do any setup.** The same goes for if your website is in this format - `www.yourwebsite.tld/feeling-o-meter`. If you have a different page for whatever reason (e.g. you didn't call your repo feeling-o-meter or you didn't name the folder on your web server feeling-o-meter), don't worry, the setup process is quite simple, and will only take a few extra minutes.
