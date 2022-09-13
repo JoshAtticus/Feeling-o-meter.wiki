@@ -70,3 +70,6 @@ Start by clicking on the "Settings" button near the top of your repo's website. 
 Once in the Pages section of the Settings menu, look for the "Branch" section. Once you've found it, open the "None ⏷" dropdown menu, and select the "main" branch. Once selected, press the "Save" button to enable GitHub pages.
 
 ![Branch Section](https://user-images.githubusercontent.com/72828296/189810056-73dc3a46-5a6f-431e-8a45-11b37e6815f6.png)
+
+# Next step
+Go ahead and complete the [Using Feeling-o-meter guide](https://github.com/JoshAtticus/Feeling-o-meter/wiki/Using-Feeling-o-meter).
