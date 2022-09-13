@@ -18,6 +18,15 @@ Open up `about.html`, and locate `<h1>All about (name)</h1>`. Once you've found 
 ## contact.html
 Go ahead and open `contact.html`, and locate `<h1>Contact (name)</h1>`. Once you've found it, change `(name)` to whatever your name is.
 
+# Changing the PWA app name
+The PWA app name is the name of the shortcut that appears on your home screen when you install feeling-o-meter as an app.
+## index.html
+Open up `index.html`, and go to the top of the page. Inside the <head> tags, change every instance of "(name)" to the name of your repo.
+## about.html
+Open up `about.html`, and go to the top of the page. Inside the <head> tags, change every instance of "(name)" to the name of your repo.
+## contact.html
+Open up `contact.html`, and go to the top of the page. Inside the <head> tags, change every instance of "(name)" to the name of your repo.
+
 # Setting up `about.html`
 Feeling-o-meter contains an about section, which allows website viewers to learn more about you.
 ## Adding some facts about yourself
@@ -37,4 +46,12 @@ Favicons are the icons you see next to the title, and setting them up will depen
 ## Finding your website address
 By default when you are using GitHub Pages, your website will be hosted on *yourgithubusername*.github.io/repo-name. In this tutorial, our repo name is going to be `Feeling-o-meter` and our GitHub username is `JoshAtticus`.
 ## Setting up
-If your website is `yourgithubusername.github.io/feeling-o-meter`, **congratulations, you do not need to do any setup.** The same goes for if your website is in this format - `www.yourwebsite.tld/feeling-o-meter`. If you have a different page for whatever reason (e.g. you didn't call your repo feeling-o-meter or you didn't name the folder on your web server feeling-o-meter), don't worry, the setup process is quite simple, and will only take a few extra minutes.
+If your website is `yourgithubusername.github.io/feeling-o-meter`, **congratulations, you do not need to do any setup.** The same goes for if your website is in this format - `www.yourwebsite.tld/feeling-o-meter`. 
+
+If you have a different page for whatever reason (e.g. you didn't call your repo feeling-o-meter or you didn't name the folder on your web server feeling-o-meter), don't worry, the setup process is quite simple, and will only take a few extra minutes.
+### index.html
+Open up `index.html`, and go to the top of the page. Inside the <head> tags, change every instance of "feeling-o-meter" to the name of your repo.
+### about.html
+Open up `about.html`, and go to the top of the page. Inside the <head> tags, change every instance of "feeling-o-meter" to the name of your repo.
+### contact.html
+Open up `contact.html`, and go to the top of the page. Inside the <head> tags, change every instance of "feeling-o-meter" to the name of your repo.
