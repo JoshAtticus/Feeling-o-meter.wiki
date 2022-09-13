@@ -17,3 +17,6 @@ Once you've clicked the "Use this Template" button, you can create a new repo co
 > **Note**
 >
 > For simplicity in the future, we recommend calling your repo (or folder on your server) "feeling-o-meter", as this will eliminate the need for further favicon setup.
+
+# Next step
+Go ahead and complete the [Basic Setup guide](https://github.com/JoshAtticus/Feeling-o-meter/wiki/Basic-Setup).
