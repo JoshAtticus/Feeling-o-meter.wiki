@@ -46,7 +46,7 @@ Favicons are the icons you see next to the title, and setting them up will depen
 ## Finding your website address
 By default when you are using GitHub Pages, your website will be hosted on *yourgithubusername*.github.io/repo-name. In this tutorial, our repo name is going to be `Feeling-o-meter` and our GitHub username is `JoshAtticus`.
 ## Setting up
-If your website is `yourgithubusername.github.io/feeling-o-meter`, **congratulations, you do not need to do any setup.** The same goes for if your website is in this format - `www.yourwebsite.tld/feeling-o-meter`. 
+If your website is `yourgithubusername.github.io/feeling-o-meter`, **congratulations, you do not need to do any setup, you can skip this step.** The same goes for if your website is in this format - `www.yourwebsite.tld/feeling-o-meter`. 
 
 If you have a different page for whatever reason (e.g. you didn't call your repo feeling-o-meter or you didn't name the folder on your web server feeling-o-meter), don't worry, the setup process is quite simple, and will only take a few extra minutes.
 ### index.html
