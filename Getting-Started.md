@@ -1,3 +1,5 @@
+# THIS TUTORIAL IS OUTDATED, PLEASE WAIT UNTIL A NEW ONE IS WRITTEN!
+
 # Cloning the template
 To clone the template, make sure you're logged in with the GitHub account you want to host Feeling-o-meter on. 
 
